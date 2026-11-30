@@ -13,8 +13,13 @@ Une entrée par semaine, du fichier `S04.md` au fichier `S13.md`.
 
 | Fichier | Semaine | État |
 |---|---|---|
-| [S04.md](S04.md) | S04 (21–25 sept.) | À rédiger |
-| [S05.md](S05.md) | S05 | À rédiger |
-| [S06.md](S06.md) | S06 | À rédiger |
-| ... | ... | ... |
-| [S13.md](S13.md) | S13 | À rédiger |
+| [S04.md](S04.md) | S04 (21–25 sept.) | Rédigé |
+| [S05.md](S05.md) | S05 | Rédigé |
+| [S06.md](S06.md) | S06 | Rédigé |
+| [S07.md](S07.md) | S07 | Rédigé |
+| [S08.md](S08.md) | S08 | Rédigé |
+| [S09.md](S09.md) | S09 | Rédigé |
+| [S10.md](S10.md) | S10 | Rédigé |
+| [S11.md](S11.md) | S11 | Rédigé |
+| [S12.md](S12.md) | S12 | Rédigé |
+| [S13.md](S13.md) | S13 | Rédigé |
