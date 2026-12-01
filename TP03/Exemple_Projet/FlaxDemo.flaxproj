@@ -1,0 +1,15 @@
+{
+  "Name": "FlaxDemo",
+  "Version": "1.0",
+  "Company": "TP04",
+  "Copyright": "",
+  "GameTarget": "GameTarget",
+  "EditorTarget": "GameEditorTarget",
+  "References": [
+    {
+      "Name": "$(EnginePath)/Flax.flaxproj"
+    }
+  ],
+  "DefaultScene": null,
+  "MinEngineVersion": "1.9"
+}

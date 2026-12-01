@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flax Engine — Exposé interactif</title>
+<meta name="description" content="Exposé complet sur Flax Engine : moteur de jeu 3D open source en C#/C++.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="bg-grid"></div>
+<div class="bg-glow g1"></div>
+<div class="bg-glow g2"></div>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">◆</span>
+    <span class="brand-text">FLAX ENGINE</span>
+    <span class="brand-sub">Exposé · Veille technologique</span>
+  </div>
+  <div class="controls">
+    <button id="btnPrev" aria-label="Précédent">◀</button>
+    <span id="counter">1 / 19</span>
+    <button id="btnNext" aria-label="Suivant">▶</button>
+    <button id="btnFull" aria-label="Plein écran"> ( ) </button>
+  </div>
+</header>
+
+<main id="deck">
+
+  <!-- 1 -->
+  <section class="slide active" data-title="Titre">
+    <div class="hero">
+      <div class="hero-badge">Moteur de jeu 3D · Open source · C# / C++</div>
+      <h1>Flax Engine</h1>
+      <p class="hero-sub">Un moteur léger, performant et productif pour créer des jeux et des expériences 3D modernes.</p>
+      <div class="hero-cube">
+        <div class="cube">
+          <div class="face f1">C#</div>
+          <div class="face f2">C++</div>
+          <div class="face f3">PBR</div>
+          <div class="face f4">VR</div>
+          <div class="face f5">Physique</div>
+          <div class="face f6">Audio</div>
+        </div>
+      </div>
+      <div class="hero-meta">
+        <span>Présenté par : Lawson Hetchely, Teyi Didier Samuel</span>
+        <span>Collège d'Alma · 420-5SH-AA</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section class="slide" data-title="C'est quoi ?">
+    <h2>1. C'est quoi ?</h2>
+    <div class="one-liner">
+      <span class="quote">«</span>
+      Flax Engine est un moteur de jeu 3D open source en C# et C++, léger et performant, offrant un éditeur comparable à Unreal Engine avec un focus sur la productivité et la vitesse de développement.
+      <span class="quote">»</span>
+    </div>
+    <div class="grid3">
+      <div class="card"><h3>🎯 Objectif</h3><p>Combler le vide entre les moteurs lourds (Unreal) et les moteurs légers (Godot) en offrant performance + productivité.</p></div>
+      <div class="card"><h3>⚡ Vitesse</h3><p>Compilation et import d'actifs quasi instantanés. Itération rapide en éditeur.</p></div>
+      <div class="card"><h3>🔓 Open source</h3><p>Code source complet disponible sur GitHub. Pas de boîte noire.</p></div>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section class="slide" data-title="Pourquoi Flax ?">
+    <h2>Pourquoi choisir Flax ?</h2>
+    <ul class="bullets">
+      <li><strong>Éditeur moderne</strong> et intuitif, disposition familière pour les utilisateurs d'Unreal Engine.</li>
+      <li><strong>C# natif</strong> : langage principal (.NET 10 SDK, C# 14), intégration étroite.</li>
+      <li><strong>C++ natif</strong> pour les parties critiques en performance, accès direct à l'API.</li>
+      <li><strong>Visual Scripting</strong> disponible pour prototyper sans écrire de code.</li>
+      <li><strong>Hot-reload</strong> C#/C++ dans l'éditeur, itération rapide.</li>
+      <li><strong>Performances excellentes</strong> : consommation faible, compilation complète &lt; 3 min.</li>
+      <li><strong>Documentation complète</strong> : manuel, API, tutoriels, échantillons, guides de migration.</li>
+    </ul>
+  </section>
+
+  <!-- 4 -->
+  <section class="slide" data-title="Licence et coût">
+    <h2>2. Licence et coût</h2>
+    <table class="table">
+      <thead><tr><th>Aspect</th><th>État</th></tr></thead>
+      <tbody>
+        <tr><td>Gratuité</td><td>Gratuit (non commercial et éducatif).</td></tr>
+        <tr><td>Redevances</td><td>4 % au-delà de 250 000 $ USD par trimestre (par produit).</td></tr>
+        <tr><td>Usage commercial</td><td>Autorisé avec redevance au-delà du seuil.</td></tr>
+        <tr><td>Code source</td><td>Complet sur GitHub (sous EULA, pas une licence OSI).</td></tr>
+        <tr><td>Licence personnalisée</td><td>Per-seat / forfait, pour usages non-jeu (outils, SaaS).</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Modèle revenue-share ; seuil non agrégé entre plusieurs produits.</p>
+  </section>
+
+  <!-- 5 -->
+  <section class="slide" data-title="Courbe d'apprentissage">
+    <h2>3. Courbe d'apprentissage</h2>
+    <div class="grid3">
+      <div class="card"><h3>Prise en main</h3><p class="score good">Bonne</p><p>Interface familière pour ceux venant d'Unreal Engine. Éditeur intuitif et réactif.</p></div>
+      <div class="card"><h3>Clarté de l'interface</h3><p class="score good">Bonne</p><p>Disposition claire, similaire aux moteurs commerciaux modernes.</p></div>
+      <div class="card"><h3>Tutoriels</h3><p class="score good">Bons</p><p>Documentation complète, tutoriels pas-à-pas, FAQ, exemples, guides de migration.</p></div>
+    </div>
+    <p class="note">Ressources : docs.flaxengine.com, flaxengine.com/learn</p>
+  </section>
+
+  <!-- 6 -->
+  <section class="slide" data-title="Documentation et communauté">
+    <h2>4. Documentation et communauté</h2>
+    <table class="table">
+      <thead><tr><th>Aspect</th><th>Évaluation</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>Exhaustivité de la doc</td><td class="score great">Excellente</td><td>Manuel, API C#/C++, tutoriels HOWTO, échantillons.</td></tr>
+        <tr><td>Activité des forums</td><td class="score good">Bonne</td><td>Discord et forum actifs selon les ressources officielles.</td></tr>
+        <tr><td>Fréquence des mises à jour</td><td class="score good">Bonne</td><td>Projet actif sur GitHub avec mises à jour régulières.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 7 -->
+  <section class="slide" data-title="Langages">
+    <h2>5. Langages de programmation</h2>
+    <div class="grid3">
+      <div class="card"><h3>C#</h3><p class="score great">Natif, bien intégré</p><p>Langage principal. .NET 10 SDK, C# 14. Compilation via Flax.Build.</p></div>
+      <div class="card"><h3>C++</h3><p class="score good">Natif</p><p>Support complet, accès direct à l'API moteur, bindings auto.</p></div>
+      <div class="card"><h3>Visual Scripting</h3><p class="score good">Disponible</p><p>Prototypage sans code, accès à toute l'API.</p></div>
+    </div>
+    <p class="note">Adéquation avec les compétences : bonne pour les développeurs C# ou C++.</p>
+  </section>
+
+  <!-- 8 -->
+  <section class="slide" data-title="Rendu graphique">
+    <h2>6. Qualité du rendu graphique</h2>
+    <ul class="bullets">
+      <li><strong>Éclairage</strong> — DDGI (illumination globale temps réel) et réflexions par ray tracing logiciel.</li>
+      <li><strong>Ombres</strong> — support complet, HZB occlusion culling.</li>
+      <li><strong>Matériaux</strong> — système flexible, modèles d'ombrage personnalisés (cell shading, etc.).</li>
+      <li><strong>Technologies récentes</strong> — PBR, GPU lightmaps, spring bone physics, cloth, particules.</li>
+      <li><strong>Grandes scènes</strong> — coordonnées 64 bits (Large Worlds), streaming de contenu, batching/instancing.</li>
+    </ul>
+    <div class="viz">
+      <div class="bar"><span>Éclairage</span><div class="fill" style="width:92%"></div></div>
+      <div class="bar"><span>Ombres</span><div class="fill" style="width:90%"></div></div>
+      <div class="bar"><span>Matériaux</span><div class="fill" style="width:90%"></div></div>
+      <div class="bar"><span>PBR / moderne</span><div class="fill" style="width:93%"></div></div>
+    </div>
+  </section>
+
+  <!-- 9 -->
+  <section class="slide" data-title="Performance">
+    <h2>7. Performance et optimisation</h2>
+    <div class="grid3">
+      <div class="card"><h3>Consommation</h3><p class="score great">Excellente</p><p>Objectif du moteur : performance et rapidité (compilation/import instantanés).</p></div>
+      <div class="card"><h3>Stabilité</h3><p class="score good">Bonne</p><p>Moteur mature avec titres sortis et communauté active.</p></div>
+      <div class="card"><h3>Scènes volumineuses</h3><p class="score good">Bonne</p><p>Large Worlds (64 bits), streaming, batching/instancing.</p></div>
+    </div>
+  </section>
+
+  <!-- 10 -->
+  <section class="slide" data-title="Plateformes">
+    <h2>8. Plateformes cibles</h2>
+    <table class="table">
+      <thead><tr><th>Plateforme</th><th>Support</th></tr></thead>
+      <tbody>
+        <tr><td>Windows (x64 / ARM64)</td><td class="score great">Oui — complet</td></tr>
+        <tr><td>macOS</td><td class="score great">Oui — éditeur (arm64)</td></tr>
+        <tr><td>Linux (Ubuntu)</td><td class="score great">Oui — éditeur et outils</td></tr>
+        <tr><td>Android / iOS</td><td class="score good">Oui</td></tr>
+        <tr><td>PlayStation 4 / 5</td><td class="score good">Oui</td></tr>
+        <tr><td>Xbox One / Series X|S</td><td class="score good">Oui</td></tr>
+        <tr><td>Nintendo Switch</td><td class="score good">Oui</td></tr>
+        <tr><td>Web (WebAssembly + WebGPU)</td><td class="score mid">Expérimental (pas de C#)</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Moteurs graphiques : DirectX 11/12, Vulkan, WebGPU, Null, natif par plateforme.</p>
+  </section>
+
+  <!-- 11 -->
+  <section class="slide" data-title="Outils intégrés">
+    <h2>9. Outils intégrés</h2>
+    <div class="grid2">
+      <div class="card"><h3>Éditeur de scènes</h3><p>Éditeur complet, extensible, hot-reload C#/C++.</p></div>
+      <div class="card"><h3>Animation</h3><p>Anim Graph, State Machine, blend, spring bones, ragdolls.</p></div>
+      <div class="card"><h3>Physique</h3><p>Moteur physique intégré, cloth, terrain, foliage.</p></div>
+      <div class="card"><h3>Audio</h3><p>Support audio intégré.</p></div>
+      <div class="card"><h3>Débogage</h3><p>Profilers (CPU, mémoire, GPU), crash dumps, logs.</p></div>
+      <div class="card"><h3>Visual Scripting</h3><p>Prototypage sans code, accès à toute l'API.</p></div>
+      <div class="card"><h3>UI</h3><p>Rich text, wrapping, widgets étendus.</p></div>
+      <div class="card"><h3>Réseautage</h3><p>API bas niveau/haut niveau, Steam, Xbox Live, PSN.</p></div>
+    </div>
+  </section>
+
+  <!-- 12 -->
+  <section class="slide" data-title="Écosystème">
+    <h2>10. Écosystème et extensions</h2>
+    <table class="table">
+      <thead><tr><th>Aspect</th><th>Évaluation</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>Plugins</td><td class="score good">Bon</td><td>Système de plugins extensible (Steam, Xbox Live, PSN).</td></tr>
+        <tr><td>Samples</td><td class="score good">Bon</td><td>Flax Samples et projets de démonstration open source.</td></tr>
+        <tr><td>Communauté</td><td class="score good">Croissante</td><td>Discord actif, contributeurs GitHub, roadmap publique.</td></tr>
+        <tr><td>Boutique d'actifs</td><td class="score mid">À vérifier</td><td>Moins établi que Unity Asset Store, écosystème croissant.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 13 -->
+  <section class="slide" data-title="Pérennité">
+    <h2>11. Pérennité du projet</h2>
+    <div class="grid3">
+      <div class="card"><h3>Soutien</h3><p class="score good">Bon</p><p>Soutenu par l'équipe Flax Engine, projet commercial open source.</p></div>
+      <div class="card"><h3>Feuille de route</h3><p class="score great">Excellente</p><p>Transparente, publiée sur le site officiel.</p></div>
+      <div class="card"><h3>Maintenance long terme</h3><p class="score good">Bonne</p><p>Projet actif, communauté grandissante, mises à jour régulières.</p></div>
+    </div>
+  </section>
+
+  <!-- 14 -->
+  <section class="slide" data-title="Exemple de code">
+    <h2>Exemple de projet — Script C# Flax</h2>
+    <p>Un script attaché à un acteur fait tourner l'objet et réagit aux entrées.</p>
+    <pre class="code"><code>using FlaxEngine;
+
+public class DemoRotator : Script
+{
+    public float Speed = 90.0f;          // degrés / seconde
+    public KeyCode ToggleKey = KeyCode.Space;
+
+    private bool _active = true;
+
+    public override void OnStart()
+    {
+        Debug.Log("DemoRotator prêt — appuyez sur Espace pour pause.");
+    }
+
+    public override void OnUpdate()
+    {
+        if (Input.GetKeyDown(ToggleKey))
+            _active = !_active;
+
+        if (_active)
+            Transform.Orientation *= Quaternion.Euler(0, Speed * Time.DeltaTime, 0);
+    }
+}</code></pre>
+    <p class="note">Voir le projet exemple dans <code>TP04/Exemple_Projet/</code>.</p>
+  </section>
+
+  <!-- 15 -->
+  <section class="slide" data-title="Ce qui a fonctionné">
+    <h2>Ce qui a fonctionné</h2>
+    <ul class="bullets">
+      <li>Interface intuitive et réactive.</li>
+      <li>Compilation rapide (feedback quasi instantané) et hot-reload.</li>
+      <li>Support natif de C# familier pour les développeurs .NET.</li>
+      <li>Documentation complète et guides de migration.</li>
+      <li>Éditeur extensible et moderne, accès direct au code source.</li>
+      <li>Multiplateforme large (consoles, mobile, Web expérimental).</li>
+    </ul>
+  </section>
+
+  <!-- 16 -->
+  <section class="slide" data-title="Ce qui a bloqué">
+    <h2>Ce qui a bloqué</h2>
+    <ul class="bullets">
+      <li>Écosystème d'actifs moins vaste que Unity/Unreal.</li>
+      <li>Web : support expérimental (pas de C# scripting, pas de vidéo).</li>
+      <li>Consoles : accès via partenariats, moins ouvert.</li>
+      <li>Communauté plus petite que les gros moteurs.</li>
+      <li>Licence EULA (pas OSI) malgré le code sur GitHub.</li>
+    </ul>
+  </section>
+
+  <!-- 16b -->
+  <section class="slide" data-title="Recherche et tests">
+    <h2>Recherche et tests pratiques</h2>
+    <p>Preuve concrète : installation du Flax Launcher et création d'un projet.</p>
+    <div style="text-align:center">
+      <img src="assets/install.png" alt="Installation Flax Launcher" style="max-width:100%;max-height:45vh;border-radius:12px;border:1px solid var(--border)">
+    </div>
+    <p class="note">Capture issue de nos essais (TP03). Voir aussi TP03/Recherche_tests/.</p>
+  </section>
+
+  <!-- 17 -->
+  <section class="slide" data-title="Pour quel contexte ?">
+    <h2>Pour quel contexte ?</h2>
+    <div class="card big">
+      <p>Idéal pour les <strong>équipes indie</strong> ou les <strong>studios</strong> recherchant un moteur performant et léger avec accès au code source, particulièrement quand on veut développer en C#/C++ sans les redevances lourdes des gros moteurs jusqu'à un certain seuil.</p>
+    </div>
+    <div class="grid2">
+      <div class="card"><h3>✅ Recommandé</h3><p>Prototypage rapide, jeux indie, outils internes, équipes .NET.</p></div>
+      <div class="card"><h3>⚠️ À évaluer</h3><p>Jeux AAA consoles, projets nécessitant un vaste marketplace d'actifs.</p></div>
+    </div>
+  </section>
+
+  <!-- 18 -->
+  <section class="slide" data-title="Avis préliminaire">
+    <h2>Avis préliminaire</h2>
+    <div class="rating">
+      <div class="stars">★★★★☆</div>
+      <div class="score-num">4.5 / 5</div>
+    </div>
+    <p class="justify">Très prometteur avec d'excellentes performances et productivité ; seul bémol, l'écosystème moins mature comparé aux leaders du marché.</p>
+  </section>
+
+  <!-- 19 -->
+  <section class="slide" data-title="Conclusion">
+    <h2>Conclusion</h2>
+    <ul class="bullets">
+      <li>Flax Engine = performance + productivité + accès au code source.</li>
+      <li>Excellent pour les équipes C#/C++ et les projets indie.</li>
+      <li>Écosystème à surveiller, mais moteur solide et actif.</li>
+    </ul>
+    <div class="sources">
+      <h3>Sources</h3>
+      <ul>
+        <li>Site officiel Flax Engine</li>
+        <li>Documentation officielle Flax</li>
+        <li>Dépôt GitHub FlaxEngine</li>
+        <li>Plugin OnlinePlatformSteam</li>
+        <li>Flax Launcher (téléchargement)</li>
+        <li>Notes de version 1.11 / 1.12 / 1.13</li>
+        <li>FAQ et page de licences Flax</li>
+      </ul>
+    </div>
+    <p class="thanks">Merci ! Questions ?</p>
+  </section>
+
+</main>
+
+<nav class="thumbs" id="thumbs"></nav>
+
+<script src="script.js"></script>
+</body>
+</html>

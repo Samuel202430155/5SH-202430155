@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Démo Flax — Scène interactive</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Démo Flax Engine — Scène interactive</h1>
+  <p>Simulation d'un acteur avec le script <code>DemoRotator</code> (OnStart / OnUpdate). Espace = pause.</p>
+</header>
+
+<main>
+  <section class="scene">
+    <div class="stage">
+      <div class="cube" id="cube">
+        <div class="face f1">Actor</div>
+        <div class="face f2">Speed</div>
+        <div class="face f3">Time</div>
+        <div class="face f4">OnUpdate</div>
+        <div class="face f5">Flax</div>
+        <div class="face f6">Demo</div>
+      </div>
+    </div>
+    <div class="hud">
+      <div>Angle Y : <span id="angle">0.00</span>°</div>
+      <div>État : <span id="state">En cours</span></div>
+      <div>DeltaTime : <span id="dt">0.016</span>s</div>
+    </div>
+  </section>
+
+  <section class="controls">
+    <button id="btnPlay">▶ Play</button>
+    <button id="btnPause">⏸ Pause</button>
+    <button id="btnReset">↺ Reset</button>
+    <label>Vitesse <input type="range" id="speed" min="0" max="360" value="90"> <span id="speedVal">90</span>°/s</label>
+  </section>
+
+  <section class="console">
+    <h2>Console (Output Log)</h2>
+    <div id="log"></div>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+C:\Session_Automne_2026\veille\tp4\TP04\Demo_Console\bin\Debug\net10.0\FlaxDemoConsole.exe
+C:\Session_Automne_2026\veille\tp4\TP04\Demo_Console\bin\Debug\net10.0\FlaxDemoConsole.deps.json
+C:\Session_Automne_2026\veille\tp4\TP04\Demo_Console\bin\Debug\net10.0\FlaxDemoConsole.runtimeconfig.json
+C:\Session_Automne_2026\veille\tp4\TP04\Demo_Console\bin\Debug\net10.0\FlaxDemoConsole.dll
+C:\Session_Automne_2026\veille\tp4\TP04\Demo_Console\bin\Debug\net10.0\FlaxDemoConsole.pdb
+C:\Session_Automne_2026\veille\tp4\TP04\Demo_Console\obj\Debug\net10.0\FlaxDemoConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Session_Automne_2026\veille\tp4\TP04\Demo_Console\obj\Debug\net10.0\FlaxDemoConsole.AssemblyInfoInputs.cache
+C:\Session_Automne_2026\veille\tp4\TP04\Demo_Console\obj\Debug\net10.0\FlaxDemoConsole.AssemblyInfo.cs
+C:\Session_Automne_2026\veille\tp4\TP04\Demo_Console\obj\Debug\net10.0\FlaxDemoConsole.csproj.CoreCompileInputs.cache
+C:\Session_Automne_2026\veille\tp4\TP04\Demo_Console\obj\Debug\net10.0\FlaxDemoConsole.dll
+C:\Session_Automne_2026\veille\tp4\TP04\Demo_Console\obj\Debug\net10.0\refint\FlaxDemoConsole.dll
+C:\Session_Automne_2026\veille\tp4\TP04\Demo_Console\obj\Debug\net10.0\FlaxDemoConsole.pdb
+C:\Session_Automne_2026\veille\tp4\TP04\Demo_Console\obj\Debug\net10.0\FlaxDemoConsole.genruntimeconfig.cache
+C:\Session_Automne_2026\veille\tp4\TP04\Demo_Console\obj\Debug\net10.0\ref\FlaxDemoConsole.dll

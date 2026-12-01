@@ -1,0 +1,28 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',system-ui,sans-serif;background:#0b1020;color:#e8ecf7;min-height:100vh}
+header{padding:16px 24px;border-bottom:1px solid rgba(255,255,255,0.12)}
+header h1{font-size:24px;color:#4dd0e1}
+header p{color:#9aa6c7;margin-top:4px;font-size:14px}
+main{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:16px 24px}
+.scene{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:14px;padding:20px;display:flex;flex-direction:column;align-items:center;gap:16px}
+.stage{width:220px;height:220px;perspective:600px;display:flex;align-items:center;justify-content:center}
+.cube{width:120px;height:120px;position:relative;transform-style:preserve-3d;transition:transform .05s linear}
+.face{position:absolute;width:120px;height:120px;display:flex;align-items:center;justify-content:center;font-weight:700;color:#0b1020;border:1px solid rgba(255,255,255,0.2);background:linear-gradient(135deg,#4dd0e1,#ffb347)}
+.f1{transform:translateZ(60px)}
+.f2{transform:rotateY(180deg) translateZ(60px)}
+.f3{transform:rotateY(90deg) translateZ(60px)}
+.f4{transform:rotateY(-90deg) translateZ(60px)}
+.f5{transform:rotateX(90deg) translateZ(60px)}
+.f6{transform:rotateX(-90deg) translateZ(60px)}
+.hud{font-size:14px;color:#9aa6c7;text-align:center;line-height:1.8}
+.hud span{color:#4dd0e1;font-weight:600}
+.controls{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.controls button{background:rgba(77,208,225,0.15);border:1px solid #4dd0e1;color:#e8ecf7;padding:8px 16px;border-radius:8px;cursor:pointer;font-size:14px}
+.controls button:hover{background:rgba(77,208,225,0.3)}
+.controls label{display:flex;align-items:center;gap:8px;font-size:14px}
+.console{grid-column:1/-1;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:14px;padding:16px}
+.console h2{font-size:16px;color:#4dd0e1;margin-bottom:8px}
+#log{font-family:Consolas,monospace;font-size:13px;max-height:200px;overflow-y:auto;background:#0a0e1a;border-radius:8px;padding:10px;line-height:1.6}
+.log-line{color:#d6e0ff}
+.log-line.info{color:#4ade80}
+@media (max-width:800px){main{grid-template-columns:1fr}}
